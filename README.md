@@ -1,6 +1,6 @@
 # BajajFinserv
 
-This repository contains the backend for the BFHL (Brototype Full Stack Hiring Level) API challenge, implemented using the MERN (MongoDB, Express.js, React, Node.js) stack. The API provides a `POST` endpoint to process an array of mixed data types, extracting and categorizing numbers, alphabets, and special characters, and performing specific calculations and string manipulations.
+This repository contains the backend for the BFHL API, implemented using the MERN (MongoDB, Express.js, React, Node.js) stack. The API provides a `POST` endpoint to process an array of mixed data types, extracting and categorizing numbers, alphabets, and special characters, and performing specific calculations and string manipulations.
 
 While this repository primarily focuses on the **backend (Node.js/Express.js with MongoDB)**, the project structure is laid out for a potential full MERN stack application.
 
